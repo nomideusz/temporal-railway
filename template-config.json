@@ -72,7 +72,7 @@
         "restartPolicyMaxRetries": 10
       },
       "source": {
-        "image": "temporalio/ui:2.59.0"
+        "image": "temporalio/ui:2.60.1"
       },
       "networking": {
         "serviceDomains": {}
